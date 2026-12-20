@@ -1,0 +1,10 @@
+{
+  "data": {
+    "created_at": "2026-12-20T10:27:40.530777Z",
+    "description": "",
+    "modified_at": "2026-12-20T10:27:40.530777Z",
+    "name": "TEst-repo-1"
+  },
+  "resource_type": "repository",
+  "schema_version": 1
+}
