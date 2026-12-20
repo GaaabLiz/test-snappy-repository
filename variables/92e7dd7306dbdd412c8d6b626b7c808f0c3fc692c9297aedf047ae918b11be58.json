@@ -1,0 +1,13 @@
+{
+  "data": {
+    "author": "gabliz",
+    "created_at": "2026-12-20T11:00:21.561391Z",
+    "description": "questa è una variabile",
+    "history": [],
+    "key": "hhhh",
+    "modified_at": "2026-12-20T11:01:00.630341Z",
+    "type": "number"
+  },
+  "resource_type": "variable",
+  "schema_version": 1
+}
