@@ -1,0 +1,49 @@
+{
+  "data": {
+    "author": "gabliz",
+    "automatic_enabled": true,
+    "color": "teal",
+    "created_at": "2026-12-20T12:30:58.477564Z",
+    "description": "isntallaizone config nmacchina tramite wqtc e interactive layout configuratore",
+    "icon": "backup",
+    "id": "04e31cd0cfab49f1b3dfec6e2d535f05",
+    "modified_at": "2026-12-20T16:23:24.692636Z",
+    "name": "Sleep 1",
+    "nodes": [
+      {
+        "category": "trigger",
+        "description": "asdas",
+        "id": "d310864201994e37a2387a479f076450",
+        "name": "asdas",
+        "parameters": {},
+        "type": "manual"
+      },
+      {
+        "category": "action",
+        "description": "sdfsd",
+        "id": "599ee323cafa4f6abe2ee61ea27011d3",
+        "name": "gaaaaaa",
+        "parameters": {
+          "command_id": "9e50ed7d254e48e6af8441b9c799231c"
+        },
+        "type": "run_command"
+      },
+      {
+        "category": "action",
+        "description": "dfgdf",
+        "id": "1de6a6439945423f90dde0b1527004a0",
+        "name": "dfgdf",
+        "parameters": {
+          "command_id": "9e50ed7d254e48e6af8441b9c799231c"
+        },
+        "type": "run_command"
+      }
+    ],
+    "notes": "",
+    "provenance": null,
+    "stop_on_error": true,
+    "working_directory": ""
+  },
+  "resource_type": "script",
+  "schema_version": 1
+}

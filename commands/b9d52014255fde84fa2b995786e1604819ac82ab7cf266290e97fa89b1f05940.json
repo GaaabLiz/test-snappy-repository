@@ -1,0 +1,20 @@
+{
+  "data": {
+    "author": "gabliz",
+    "created_at": "2026-12-20T12:31:58.347325Z",
+    "description": "",
+    "executable": "/bin/sh",
+    "id": "9e50ed7d254e48e6af8441b9c799231c",
+    "interactive": false,
+    "load_profile": false,
+    "modified_at": "2026-12-20T12:31:58.347325Z",
+    "name": "Sleppy",
+    "output_encoding": "",
+    "shell": "sh",
+    "text": "sleep 15",
+    "timeout_seconds": 60,
+    "variables": []
+  },
+  "resource_type": "command",
+  "schema_version": 1
+}
